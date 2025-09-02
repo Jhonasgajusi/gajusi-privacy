@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad - Gajusi App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1 {
+      color: #222;
+      text-align: center;
+    }
+    h2 {
+      margin-top: 20px;
+      color: #444;
+    }
+    p {
+      margin: 10px 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Política de Privacidad</h1>
+    <p><strong>Última actualización:</strong> Septiembre 2025</p>
+
+    <h2>Introducción</h2>
+    <p>En Gajusi App respetamos y protegemos la privacidad de nuestros usuarios. Esta aplicación no recopila datos personales sensibles de manera automática.</p>
+
+    <h2>Información que recopilamos</h2>
+    <p>- Los datos que proporciones voluntariamente en formularios (ej: nombre, correo, emprendimiento) para publicidad, a través de Formspree.</p>
+
+    <h2>Uso de la información</h2>
+    <p>- Los datos recopilados se utilizan únicamente para ponernos en contacto en relación a la publicidad solicitada.</p>
+    <p>- No compartimos ni vendemos tu información a terceros.</p>
+
+    <h2>Servicios de terceros</h2>
+    <p>Gajusi App utiliza servicios externos que pueden manejar datos según sus propias políticas:</p>
+    <ul>
+      <li>YouTube: para mostrar transmisiones en vivo y Shorts.</li>
+      <li>GitHub: para obtener información de cronogramas y eventos.</li>
+      <li>Formspree: para procesar los formularios de publicidad.</li>
+    </ul>
+
+    <h2>Seguridad</h2>
+    <p>Hacemos lo posible por proteger tu información, aunque recordá que ninguna transmisión en Internet es 100% segura.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tenés dudas o consultas sobre esta política de privacidad, podés escribirnos a: <strong>gajusitv@gmail.com</strong></p>
+  </div>
+
+  <footer>
+    &copy; 2025 Gajusi App. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
